@@ -1,0 +1,48 @@
+# モニター輝度自動制御 設定ファイル
+
+# ddc-cli実行パス
+ddc_path = "E:/Repos/cpp/ddc-cli/bin/Debug/ddc.exe"
+
+# 制御対象モニター
+[[monitors]]
+display = 0
+name = "LG ULTRAWIDE"
+enabled = true
+
+[[monitors]]
+display = 1
+name = "Surface (DDC非対応)"
+enabled = false
+
+[[monitors]]
+display = 2
+name = "Dell"
+enabled = true
+
+# 輝度スケジュール
+# 時間順に記述。各時刻の間は線形補間で段階的に変化する。
+# brightness: 0-100 の範囲で指定
+
+[[schedule]]
+time = "06:00"
+brightness = 80
+
+[[schedule]]
+time = "15:00"
+brightness = 80
+
+[[schedule]]
+time = "17:00"
+brightness = 50
+
+[[schedule]]
+time = "18:00"
+brightness = 30
+
+[[schedule]]
+time = "20:00"
+brightness = 20
+
+[[schedule]]
+time = "22:00"
+brightness = 10
